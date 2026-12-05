@@ -1,6 +1,6 @@
 # Architecture
 
-All diagrams are Mermaid; they render on GitHub and in most Markdown viewers.
+All diagrams are Mermaid;
 
 ## Class diagram
 
